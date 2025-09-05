@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaron S George – Product Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f6fa;
+            color: #1a1a1a;
+        }
+        header, footer {
+            background-color: #fff;
+            padding: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+        main {
+            padding: 30px 0;
+        }
+        h1, h2, h3, h4 {
+            margin: 0 0 15px;
+        }
+        h2 {
+            color: #222;
+        }
+        h3 {
+            color: #333;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        p, ul, li {
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .project {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+        }
+        .project-section {
+            margin-bottom: 25px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+        a {
+            color: #1e90ff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Aaron S George – Product Portfolio</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Project 1 -->
+        <section class="project">
+            <h2>WhatsApp Dark Mode</h2>
+
+            <!-- PRD Section -->
+            <div class="project-section prd-container">
+                <h3>PRD – WhatsApp Dark Mode</h3>
+                <p><strong>Author:</strong> Aaron S George</p>
+
+                <h4>1. Why We Need This</h4>
+                <p>Many users, including me, use WhatsApp late at night. The current bright white interface can cause eye strain. Compared to apps like Telegram, Instagram, or Twitter, WhatsApp feels outdated without Dark Mode. Additionally, dark screens save battery on OLED devices.</p>
+                <p><strong>Goal:</strong> Allow users to switch to Dark Mode or follow the phone’s system theme automatically.</p>
+
+                <h4>2. Goals & Scope</h4>
+                <h5>Goals:</h5>
+                <ul>
+                    <li>Add a Theme option inside Settings → Chats.</li>
+                    <li>Allow three choices: Light, Dark, or System Default.</li>
+                    <li>Ensure text and images remain clear and readable in Dark Mode.</li>
+                </ul>
+                <h5>Out of Scope:</h5>
+                <ul>
+                    <li>Fancy theme customization.</li>
+                    <li>Extending Dark Mode to WhatsApp Web.</li>
+                </ul>
+
+                <h4>3. Success Metrics</h4>
+                <ul>
+                    <li>% of users enabling Dark Mode.</li>
+                    <li>Fewer complaints about eye strain at night.</li>
+                    <li>Positive app store reviews mentioning Dark Mode.</li>
+                </ul>
+
+                <h4>4. User Insights</h4>
+                <ul>
+                    <li>“I want to be able to turn on Dark Mode when I’m using WhatsApp at night.”</li>
+                    <li>“It should just follow my phone’s theme automatically.”</li>
+                    <li>“Dark Mode should look nice but still let me read messages easily.”</li>
+                </ul>
+
+                <h4>5. Requirements</h4>
+                <h5>Functional:</h5>
+                <ul>
+                    <li>Add a Theme option in Settings → Chats.</li>
+                    <li>Switching themes applies instantly.</li>
+                </ul>
+                <h5>Non-Functional:</h5>
+                <ul>
+                    <li>Meet basic accessibility standards (contrast).</li>
+                    <li>No lag when switching themes.</li>
+                </ul>
+
+                <h4>6. Design</h4>
+                <ul>
+                    <li>Settings page with a Theme option.</li>
+                    <li>Sample chat screen in Dark Mode (mock in Figma).</li>
+                </ul>
+
+                <h4>7. Risks & Mitigations</h4>
+                <ul>
+                    <li>Poor color choices → <strong>Mitigation:</strong> Use tested, accessible color palettes.</li>
+                    <li>UI inconsistency across devices → <strong>Mitigation:</strong> QA on popular Android/iOS versions.</li>
+                    <li>Image visibility in Dark Mode → <strong>Mitigation:</strong> Ensure contrast and clarity for all images.</li>
+                </ul>
+
+                <h4>8. Timeline</h4>
+                <ul>
+                    <li>Week 1: Finalize designs.</li>
+                    <li>Weeks 2–3: Development on iOS & Android.</li>
+                    <li>Week 4: QA & small beta release.</li>
+                    <li>Week 5: Wide rollout.</li>
+                </ul>
+
+                <h4>9. Future Opportunities</h4>
+                <ul>
+                    <li>Extra customization options like AMOLED black or user-selected colors.</li>
+                    <li>Extending Dark Mode to desktop/web versions.</li>
+                </ul>
+            </div>
+
+            <!-- Wireframe Section -->
+            <div class="project-section">
+                <h3>Wireframe</h3>
+                <img src="wireframe.png" alt="wireframe">
+                <p>Figma Prototype Link:<a href="https://www.figma.com/design/fPejUMdkeGYclCsytfoZZO/Untitled?node-id=0-1&t=mkmXzeGsXT7TFm2I-1" target="_blank">View Figma Prototype</a></p>
+                
+            </div>
+
+            <!-- Teardown / Risks Section -->
+            <div class="project-section">
+                <h3>Teardown / Risks</h3>
+                <table>
+                    <tr>
+                        <th>Risk</th>
+                        <th>Solution</th>
+                    </tr>
+                    <tr>
+                        <td>Poor color choices → hard to read</td>
+                        <td>Stick to tested, accessible palettes</td>
+                    </tr>
+                    <tr>
+                        <td>UI inconsistency across devices</td>
+                        <td>QA on popular Android/iOS versions</td>
+                    </tr>
+                    <tr>
+                        <td>Image visibility in Dark Mode</td>
+                        <td>Ensure contrast and clarity for all images</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- Add more projects here -->
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Aaron George. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
